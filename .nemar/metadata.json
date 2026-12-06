@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ball_squeeze_Carlton_2025",
-  "description": "A high-density functional near-infrared spectroscopy (fNIRS) dataset recorded during a ball-squeezing motor task at Boston University. The recordings were used to develop and optimize surface-based image reconstruction methods for high-density fNIRS. The dataset is mirrored on NEMAR from OpenNeuro (ds006673).",
+  "description": "This dataset contains high-density functional near-infrared spectroscopy (fNIRS) recordings collected during a ball squeezing task at Boston University. It was released with a study on optimizing surface-based image reconstruction for high-density fNIRS. The data are organized in BIDS format.",
   "methods_description": "High-density functional near-infrared spectroscopy (fNIRS) data were collected during a ball-squeeze motor task. Data acquisition and processing followed BIDS standards (version 1.8.0) for neuroimaging datasets.",
   "license": "CC0",
   "dataset_type": "raw",
@@ -28,10 +28,10 @@
       "term": "image reconstruction"
     },
     {
-      "term": "motor task"
+      "term": "ball squeezing"
     },
     {
-      "term": "ball squeezing"
+      "term": "motor task"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -51,14 +51,14 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.18112/openneuro.ds006673.v1.0.4",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
       "identifier": "https://nemar.org/dataset/on006673",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds006673.v1.0.5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -92,5 +92,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a5ca238271a5284adae855356f83e848761d023c0a0bff615512154ae98acfc3"
+  "source_hash": "b3898250a6c468274fd261a3cb67e6f38afb0d0efd13ab43354a9fb899ac031b"
 }
