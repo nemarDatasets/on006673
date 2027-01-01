@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ball_squeeze_Carlton_2025",
-  "description": "This dataset contains high-density functional near-infrared spectroscopy (fNIRS) recordings collected during a ball squeezing task at Boston University. It was released with a study on optimizing surface-based image reconstruction for high-density fNIRS. The data are organized in BIDS format.",
+  "description": "This dataset contains high-density functional near-infrared spectroscopy (fNIRS) recordings collected during a ball squeezing task at Boston University. It was published alongside a study on optimizing surface-based image reconstruction for high-density fNIRS. The data are organized in BIDS format.",
   "methods_description": "High-density functional near-infrared spectroscopy (fNIRS) data were collected during a ball-squeeze motor task. Data acquisition and processing followed BIDS standards (version 1.8.0) for neuroimaging datasets.",
   "license": "CC0",
   "dataset_type": "raw",
